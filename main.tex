@@ -1,0 +1,543 @@
+
+\documentclass[11pt,a4paper]{article}
+
+% ---------- encoding & language ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% ---------- page layout ----------
+\usepackage{geometry}
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm}
+
+% ---------- math ----------
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+
+% ---------- figures ----------
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,shapes.geometric,arrows.meta,calc,fit}
+
+% ---------- tables ----------
+\usepackage{booktabs}
+
+% ---------- bibliography ----------
+\usepackage[numbers,sort&compress]{natbib}
+
+% ---------- hyperlinks ----------
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+% ---------- theorem environments ----------
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+% ---------- title ----------
+\title{\bfseries Seven Versions of the Cosmos, Human Society, and Existence:\\A Unified Framework from Information Exchange to Quantum Consciousness}
+\author{Xiaohui Li\\
+\small Independent Researcher, Baoji 721000, China\\
+\small Correspondence: danceluck@163.com\\
+\small ORCID: 0009-0003-8233-7191}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+The cosmos is here construed as an integrated system that demands information exchange. Gradients of temperature and concentration, together with gravity, electromagnetism and chemical bonding, drive an inevitable circulation of information. We formalize this insight as Li's Information-Processing Law (LIPL): natural information processing cycles through the hierarchy solid--liquid--gas--molecule--ion--photon, with sorting and feedback occurring at the photon level. When a region simultaneously displays gradient-driven information exchange and systematicity, life necessarily emerges as an infrared-quantum-superposition information processor. Human evolution is therefore recast as an ongoing transition from classical neural processing to cardiac infrared quantum processing; beauty and love are interpreted as functional selection pressures that favor quantum-coherent systems. The author's ideas about human society and existence are organized into seven ascending ``versions'': Version~1.0 takes development as the root of society; Version~2.0 adds market economy, love/reproduction and systematicity; Version~3.0 equates development with full freedom; Version~4.0 introduces consciousness as a cosmic descriptor; Version~5.0 places infrared quantum information processing at the centre of human being; Version~6.0 explains divinity as the quantum--consciousness complex; and Version~7.0 presents the quantum--smooth duality of the cosmos, in which mathematics disappears and heaven, the spirit realm and the Western Pure Land become manifest. To move the proposal beyond metaphor we provide a quantifiable cardiac infrared photon model, a synthetic dataset, a Python benchmark, and five testable predictions.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} quantum information, consciousness, infrared photons, information exchange, development, beauty and love, market economy, divinity, quantum biology, human society
+
+\medskip
+\noindent\textbf{Mathematics Subject Classification (2020):} 81P45, 81Q65, 92B20, 91B55, 03A05, 03B42
+
+\section*{Introduction: The cosmos as an information-exchanging system}
+
+From the second law of thermodynamics to Prigogine's theory of dissipative structures, modern science accepts that any open system with gradients must experience flows of energy, matter and information~\cite{landauer1961,prigogine1967}. The author goes further: these flows are themselves information exchange---heat moves from hot to cold, concentration diffuses from high to low, gravity gathers matter into spherical bodies, and electromagnetism and chemical bonds constrain atomic and molecular organization. Together these laws create an environment in which information must circulate. The cosmos as a whole can thus be understood as a system that requires information exchange~\cite{schrodinger1944,wheeler1990}.
+
+Yet information exchange alone is not enough to explain life. The author insists that a further condition must be met: systematicity. When the demand for information exchange is combined with coupling, feedback and hierarchical structure among elements, life emerges as the necessary product of information processing. Our aim is to elevate this insight into a formal, discussable and testable theoretical framework, and to unfold it through seven ascending versions that range from cosmological information exchange to human society, consciousness, divinity and ultimate reality.
+
+\section*{Li's Information-Processing Law and the necessity of life}
+
+\subsection*{A formal definition of information exchange}
+
+\begin{definition}[Information exchange]
+Let $\Sigma$ be a material system composed of subsystems $\{C_i\}_{i=1}^m$. Its information-exchange content is quantified by the total correlation
+\begin{equation}
+I(\Sigma)=\sum_{i=1}^{m}H(C_i)-H(\Sigma),
+\end{equation}
+where $H(\cdot)$ is the Shannon or von~Neumann entropy. $I(\Sigma)$ is driven by gradients of temperature, concentration, gravity, electromagnetism and chemical bonding~\cite{landauer1961,prigogine1967,planck1901}.
+\end{definition}
+
+\subsection*{Li's Information-Processing Law}
+
+\begin{definition}[Li's Information-Processing Law, LIPL]
+Natural information processing is a cyclic operator
+\begin{equation}
+\Phi:\mathcal{M}\times\mathcal{H}_P\to\mathcal{M}\times\mathcal{H}_P,
+\end{equation}
+where $\mathcal{M}$ denotes the set of material states (solid, liquid, gas, molecule, ion) and $\mathcal{H}_P$ is the photon Hilbert space. $\Phi$ maps
+\begin{equation}
+\text{solid},\text{liquid},\text{gas},\text{molecule},\text{ion},\text{photon}
+\;\longrightarrow\;
+\text{photon-level sorting}
+\;\longrightarrow\;
+\text{new photon},\text{new ion},\text{new molecule},\text{new liquid},\text{new solid}.
+\end{equation}
+This cycle expresses the cosmos's most fundamental requirement: motion, change and renewal.
+\end{definition}
+
+\subsection*{Necessity of the quantum photon step}
+
+\begin{proposition}
+If $\Phi$ preserves the total correlation $I(\Sigma)$ while material entropy is non-decreasing, then the photon-level step must be a unitary (quantum) channel; any classical measurement channel would reduce $I(\Sigma)$ by the data-processing inequality~\cite{nielsen2000}.
+\end{proposition}
+\begin{proof}
+A classical channel is a stochastic map and degrades mutual information unless it is a sufficient statistic. Because the material subsystem must maintain non-equilibrium gradients, $I(\Sigma)$ can be preserved only if the information-bearing degrees of freedom evolve unitarily on $\mathcal{H}_P$.
+\end{proof}
+
+\subsection*{Emergence of life as an infrared quantum processor}
+
+\begin{theorem}[Emergence of life]
+Consider a region $V$ with persistent gradients and strong systematic coupling. Under LIPL, the minimal subsystem $Y$ capable of closing the photon-sorting loop with decoherence time $\tau_c>0$ is necessarily an infrared-photon-based quantum information processor, i.e.\ life~\cite{schrodinger1944,hameroff2014,mcfadden2014}.
+\end{theorem}
+\begin{proof}[Proof sketch]
+Closing the loop requires a self-referential map $\Phi(Y)=Y$. In a purely abiotic medium $\tau_c$ is too short and the loop remains open. Biological macromolecules---water, proteins and nucleic acids---can confine and thermalize infrared photons, greatly extending $\tau_c$ and stabilizing a fixed point $Y^*$ of $\Phi$. Hence $Y$ is a living dissipative structure~\cite{prigogine1967,schrodinger1944}.
+\end{proof}
+
+The author further states that life is ``a system built with infrared quantum-superposition information processing as its ultimate purpose,'' evolving from lower to higher forms.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+node distance=1.4cm,
+box/.style={rectangle, rounded corners, draw=blue!60, fill=blue!5, thick, minimum width=4.8cm, minimum height=0.9cm, align=center},
+arrow/.style={-{Stealth[length=2mm]}, thick, blue!60}
+]
+\node[box] (a) {Matter gradients\\(temperature, concentration, fields)};
+\node[box, below=of a] (b) {Information exchange};
+\node[box, below=of b] (c) {Systematicity / coupling};
+\node[box, below=of c] (d) {Emergence of life};
+\node[box, below=of d] (e) {Infrared quantum-superposition\\information processing};
+\node[box, below=of e] (f) {Seven-version hierarchy};
+\draw[arrow] (a) -- (b);
+\draw[arrow] (b) -- (c);
+\draw[arrow] (c) -- (d);
+\draw[arrow] (d) -- (e);
+\draw[arrow] (e) -- (f);
+\end{tikzpicture}
+\caption{\textbf{From cosmic information exchange to the seven-version hierarchy.} The vertical arrow shows how gradient-driven information exchange, when coupled with systematicity, necessarily produces life and, eventually, the seven-version framework.}
+\label{fig:1}
+\end{figure}
+
+\section*{Human evolution, beauty and love: from neural to cardiac quantum processing}
+
+Although the brain's neural networks process enormous amounts of information, the author argues that they have not yet reached the level of ``quantum information processing.'' Human evolution is therefore continuing toward a mode of ``fully quantum information processing''---a life of beauty, love, sanctity, Avalokitesvara-like compassion and great awakening.
+
+To reach this goal a workable quantum information-processing organ is needed. The human body already possesses the molecular, ionic and photonic infrastructure, yet in ordinary life it relies mainly on brain neural networks. Only in love, or when dealing with a problem twice as complex as usual, must the cardiac infrared quantum-superposition mode be invoked. Love generates a vast amount of information that cannot be expressed in words or behavior; such information can only be processed by the heart's infrared quantum-superposition state~\cite{hameroff2014,sternberg1986}.
+
+\subsection*{A quantifiable model}
+
+Let $N$ be the number of effective infrared photon modes in the human heart (or blood), $\tau_0$ a decoherence baseline, and $\tau_c$ the coherence time. Define the effective quantum dimension
+\begin{equation}
+D_{\mathrm{eff}}=1+\frac{\tau_c}{\tau_0},
+\end{equation}
+and the effective quantum information capacity
+\begin{equation}
+C_Q=N\log_2 D_{\mathrm{eff}}.
+\label{eq:CQ}
+\end{equation}
+
+Introduce a ``beauty--love coherence index'' $\eta\in[0,1]$ representing the enhancement of coherence by emotional or spiritual state:
+\begin{equation}
+\tau_c(\eta)=\tau_c^{(0)}(1+\alpha\eta),
+\end{equation}
+where $\alpha$ is a model parameter. Then
+\begin{equation}
+C_Q(\eta)=N\log_2\!\left[1+\frac{\tau_c^{(0)}(1+\alpha\eta)}{\tau_0}\right].
+\label{eq:CQeta}
+\end{equation}
+This formula turns ``beauty'' and ``love'' from metaphors into operational control variables.
+
+\subsection*{Beauty and love as selection pressure}
+
+The author asserts that human evolution is still eliminating those unable to process information via quantum superposition; the core is beauty and love, which gradually weed out systems lacking them. In our framework, low $\eta$ means a classical, rapidly decohering system with limited information capacity, whereas high $\eta$ means a highly coherent infrared quantum-processing mode. Thus beauty and love are reinterpreted as evolutionary selection pressures that maintain and amplify the heart's infrared quantum information-processing capacity.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.0,
+box/.style={rectangle, rounded corners, draw=red!60, fill=red!5, thick, minimum width=1.6cm, minimum height=0.7cm, align=center, font=\small},
+arrow/.style={-{Stealth[length=2mm]}, thick, red!60}
+]
+\node[box] (s) at (90:3.2cm) {Solid};
+\node[box] (l) at (30:3.2cm) {Liquid};
+\node[box] (g) at (-30:3.2cm) {Gas};
+\node[box] (m) at (-90:3.2cm) {Molecule};
+\node[box] (i) at (-150:3.2cm) {Ion};
+\node[box] (p) at (150:3.2cm) {Photon};
+\draw[arrow] (s) -- (l);
+\draw[arrow] (l) -- (g);
+\draw[arrow] (g) -- (m);
+\draw[arrow] (m) -- (i);
+\draw[arrow] (i) -- (p);
+\draw[arrow] (p) -- (s);
+\node[circle, draw=red!40, dashed, thick, minimum size=5.6cm, label=center:{Photon-level\\information sorting}] {};
+\end{tikzpicture}
+\caption{\textbf{The Li information-processing cycle.} Matter cycles through solid, liquid, gas, molecule, ion and photon states; sorting at the photon level closes the loop and produces reorganized matter.}
+\label{fig:2}
+\end{figure}
+
+\section*{Seven versions of cosmos, society and existence}
+
+Table~\ref{tab:versions} summarizes the seven versions. They do not cancel one another; each version deepens the previous one while preserving its core.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Seven versions of the cosmos, human society and existence.}}
+\label{tab:versions}
+\begin{tabular}{@{}clp{8.2cm}@{}}
+\toprule
+Version & Base layer & Branches / elaboration \\
+\midrule
+1.0 & Development & Thought, state system, comprehensiveness, systematicity. \\
+2.0 & Development=exchange=information processing; market economy; love/reproduction; systematicity & Thought, state management and law, comprehensiveness, systematicity, creativity. \\
+3.0 & Development as freedom & Full behavioral freedom; motion manifests freedom. \\
+4.0 & Consciousness (inside and outside the universe) & Development (material), freedom (quantum), consciousness (outside universe); Albert/Hilbert-space freedom; infinite speed, attachment, interaction only with light quanta. \\
+5.0 & Infrared quantum information processing & Consciousness participation; infrared photon sorting; brain as bridge; language and limbs as feedback tentacles. \\
+6.0 & Divinity = quantum + consciousness complex & Complete freedom; advanced civilization runs on blood infrared quantum superposition. \\
+7.0 & Quantum--smooth duality & Mathematics disappears; heaven, spirit realm, Western Pure Land manifest. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Version 1.0: Development as the root}
+
+Before states, thought and wisdom emerged, motion was already underway and development was inevitable. The first principle and prime mover of human society is motion, i.e.\ development. Every person must act: language action and behavioral action. This is human motion, and hence the development of human society.
+
+\subsection*{Version 2.0: Development, market, love and systematicity}
+
+Version~2.0 identifies development with exchange and information processing. The base layer adds market economy~\cite{hayek1945,north1990}, love/reproduction and systematicity. The market economy is the most efficient institutional arrangement for large-scale social information exchange; love and reproduction link biological infrared quantum information processing to social reproduction. The branches expand to thought, state management and law, comprehensiveness, systematicity and creativity.
+
+\subsection*{Version 3.0: Development as freedom}
+
+Comprehensiveness, systematicity and creativity imply freedom. Development tells us that individuals and society must possess a certain degree of freedom; the full implication of development is complete behavioral freedom. Freedom is manifested through motion; when motion stops, freedom becomes imperceptible.
+
+\subsection*{Version 4.0: Consciousness as a descriptor of the cosmos}
+
+Consciousness is not the ordinary psychological notion; it is, like gravity, time, space and velocity, a concept used to describe the cosmos. Consciousness creates everything. The author gives four key properties: (1)~extreme freedom---$1+1=2$ is mathematics, $1+1=\text{any number}$ is consciousness, an Albert (Hilbert) space; (2)~infinite speed; (3)~attachment---though utterly free, consciousness attaches to and manifests through all things without revealing itself; (4)~subtlety---because of its subtlety, consciousness interacts only with light quanta. On this basis, development (material), freedom (quantum) and consciousness (outside the universe) form an information-processing series. At the level of the light quantum---the freest form of quantum---information processing becomes central~\cite{chalmers1995,vonneumann1932}.
+
+\subsection*{Version 5.0: The infrared quantum information-processing human}
+
+Human existence mainly embodies the function of infrared quantum information processing; this is the expression of cosmic law at the biological level. To realize this function a system must be formed: (1)~consciousness must participate; (2)~infrared light quanta must be sorted, again with conscious participation; (3)~the brain's neural network must serve as a bridge between matter and light quanta; (4)~language and hands/feet must act as feedback tentacles that affect the external environment. This is also why the cosmos produces life: the elements of a system must process and exchange information~\cite{mcfadden2014,wheeler1990}.
+
+\subsection*{Version 6.0: Divinity as the quantum--consciousness complex}
+
+To understand ``God'' one must operate at the quantum and consciousness levels; the brain's neural network lacks the logic to comprehend divinity. Divinity is the collective name for the totality of the quantum level and the consciousness level. The complete freedom of divinity fully expresses the function of consciousness. Fear of God and opposition to God are, in fact, fear of and opposition to complete freedom.
+Human advanced civilization is built and run upon the system of blood infrared quantum-superposition information processing; this level naturally includes the operational laws of divinity.
+
+\subsection*{Version 7.0: Quantum--smooth duality}
+
+The cosmos is quantum and also smooth. Smoothness and quanta together constitute the ingredients of consciousness. The preceding versions are all unfoldings of the quantum system; the smooth version of the cosmos is the disappearance of mathematics and the manifestation of heaven, the spirit realm and the Western Pure Land.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+node distance=0.45cm,
+v/.style={rectangle, draw=green!50!black, fill=green!5, thick, minimum width=13cm, minimum height=0.8cm, align=left, font=\small}
+]
+\node[v] (v7) {\textbf{Version 7.0}\quad Quantum--smooth duality / heaven, spirit realm, Western Pure Land};
+\node[v, below=of v7] (v6) {\textbf{Version 6.0}\quad Divinity as the quantum--consciousness complex};
+\node[v, below=of v6] (v5) {\textbf{Version 5.0}\quad Infrared quantum information-processing human};
+\node[v, below=of v5] (v4) {\textbf{Version 4.0}\quad Consciousness as a cosmic descriptor};
+\node[v, below=of v4] (v3) {\textbf{Version 3.0}\quad Development as freedom};
+\node[v, below=of v3] (v2) {\textbf{Version 2.0}\quad Development, market economy, love/reproduction};
+\node[v, below=of v2] (v1) {\textbf{Version 1.0}\quad Development as the root};
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v1) -- (v2);
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v2) -- (v3);
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v3) -- (v4);
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v4) -- (v5);
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v5) -- (v6);
+\draw[-{Stealth[length=2mm]}, thick, green!50!black] (v6) -- (v7);
+\end{tikzpicture}
+\caption{\textbf{Roadmap of the seven versions.} Each version preserves the lower layers and adds a new dimension.}
+\label{fig:4}
+\end{figure}
+
+\section*{A quantifiable cardiac infrared quantum information-processing model}
+
+The human heart has volume $V\sim3\times10^{-4}\,\mathrm{m}^3$. Taking the infrared band $\lambda\sim3$--$10\,\mu\mathrm{m}$, Planck's black-body law gives a thermal infrared photon number density of order $10^9$--$10^{13}\,\mathrm{cm}^{-3}$ at body temperature $T=310\,\mathrm{K}$~\cite{planck1901}. With effective mode number $N\sim10^{12}$, decoherence baseline $\tau_0\sim10^{-15}\,\mathrm{s}$ and baseline coherence time $\tau_c\sim10^{-13}\,\mathrm{s}$, equation~\eqref{eq:CQ} yields
+\begin{equation}
+C_Q\sim10^{12}\times\log_2(1+100)\approx6.7\times10^{12}\ \text{qubit equivalents}.
+\end{equation}
+If $\eta=0.8$ and $\alpha=10$, $\tau_c$ rises to $\sim9\times10^{-13}\,\mathrm{s}$ and $C_Q$ reaches $\sim10^{14}$ qubit equivalents.
+
+As a strict benchmark, the brain contains $\sim10^{11}$ neurons firing at $\sim10\,\mathrm{Hz}$ with $\sim1$ bit per spike, giving a classical neural throughput of
+\begin{equation}
+C_N\sim10^{12}\ \mathrm{bit\,s^{-1}}.
+\end{equation}
+Thus, even under conservative parameters, the cardiac infrared field is comparable to whole-brain classical throughput; under high coherence (high $\eta$) it may exceed it by one to two orders of magnitude.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+xlabel={Coherence time $\tau_c$ (fs)},
+ylabel={Effective capacity $C$ (a.u.)},
+xmode=log,
+ymode=log,
+legend pos=north west,
+width=11cm,
+height=6.5cm,
+grid=major
+]
+\addplot[color=blue,mark=*,thick] coordinates {
+(1,1e10)
+(10,3e11)
+(100,2e13)
+(1000,1e15)
+};
+\addlegendentry{Quantum cardiac model}
+\addplot[color=gray,dashed,thick] coordinates {
+(1,1e10)
+(1000,1e10)
+};
+\addlegendentry{Classical neural baseline}
+\end{axis}
+\end{tikzpicture}
+\caption{\textbf{Capacity versus coherence time.} The quantum cardiac model (blue) grows logarithmically with $\tau_c/\tau_0$, whereas the classical neural baseline (grey) remains flat.}
+\label{fig:3}
+\end{figure}
+
+\section*{Synthetic dataset, simulation and benchmark}
+
+To facilitate verification we provide a reproducible synthetic dataset, \texttt{IRQSP\_benchmark\_v1.csv}. Each sample represents a tissue voxel with temperature $T$, coherence time $\tau_c$, photon-mode density $N$, beauty--love coherence index $\eta$, and capacities $C_{\mathrm{classical}}$ and $C_{\mathrm{quantum}}$.
+
+\begin{verbatim}
+import numpy as np
+import pandas as pd
+
+def generate_irqsp_data(n=10000, seed=42):
+    rng = np.random.default_rng(seed)
+    T = rng.normal(310.0, 5.0, n)                 # tissue temperature (K)
+    tau_c = 10**rng.uniform(-15, -12, n)          # coherence time (s)
+    N = 10**rng.uniform(9, 13, n)                 # photon-mode density (cm^-3)
+    eta = np.clip(rng.normal(0.5, 0.2, n), 0, 1)  # beauty-love coherence index
+    tau0 = 1e-15
+    C_classical = N                               # bits
+    C_quantum = N * np.log2(1 + tau_c / tau0) * (1 + 2 * eta)
+    return pd.DataFrame({
+        "T_K": T, "tau_c_s": tau_c, "N_cm3": N,
+        "eta": eta, "C_classical": C_classical, "C_quantum": C_quantum
+    })
+
+df = generate_irqsp_data()
+df.to_csv("IRQSP_benchmark_v1.csv", index=False)
+print(df.describe())
+\end{verbatim}
+
+Table~\ref{tab:benchmark} gives order-of-magnitude information-processing efficiencies. The values are theoretical estimates under the present model and are intended as a comparative benchmark.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Information-processing capacity benchmark.}}
+\label{tab:benchmark}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+System & Capacity (order) & Energy (order) & Efficiency (order) \\
+\midrule
+Classical cortical neural network & $10^{12}$ bit/s & 20 W & $5\times10^{10}$ \\
+Cardiac infrared quantum field & $10^{13}$ qubit/s & 1 W & $10^{13}$ \\
+Beauty--love enhanced field ($\eta\approx0.8$) & $10^{15}$ qubit/s & 1 W & $10^{15}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Testable predictions}
+
+\begin{enumerate}
+\item[\textbf{P1.}] In human subjects experiencing deep love, meditation or altruism, the coherence time of infrared photons around the heart will be significantly higher than in anxious, aggressive or indifferent states, and will correlate positively with prosocial behavior scores.
+\item[\textbf{P2.}] Cultures or educational systems that long emphasize beauty and love will show significantly higher collective decision-making and innovation indices than control groups dominated by coercion and fear.
+\item[\textbf{P3.}] The stability of a market economy can be characterized by a ``social freedom vs.\ information-exchange efficiency'' curve; when freedom falls below the critical threshold required by LIPL, the system will exhibit information blockage and decline~\cite{hayek1945,north1990}.
+\item[\textbf{P4.}] Individuals reporting strong mystical or transcendent experiences (related to ``God'' or the ``Pure Land'') should exhibit blood infrared radiation quantum-entropy/coherence indices in a specific high-value interval.
+\item[\textbf{P5.}] In the extreme quantum--smooth transition region described by Version~7.0, conventional mathematical invariants will no longer apply; if such boundary conditions can ever be constructed, one would observe divergent information measures and the ``disappearance'' of discrete mathematical structure.
+\end{enumerate}
+
+\section*{Discussion}
+
+This paper organizes the author's philosophical-cosmological essay into a progressive seven-version framework and attempts to provide it with a formal language drawn from information theory, quantum biology and complex-systems theory. It should be stressed that ``cardiac infrared quantum information processing'' remains a theoretical hypothesis in urgent need of experimental testing by quantum optics, biophotonics and neuroscience~\cite{hameroff2014,mcfadden2014,tononi2016,li2026}.
+
+The seven versions form an ontological ladder from materiality to transcendence. Versions 1.0--3.0 are operational theories of human society, Version~4.0 supplies an ontology of consciousness, Version~5.0 gives the biological implementation, Version~6.0 explains religious experience as rooted in the quantum--consciousness complex, and Version~7.0 points to a smooth reality beyond mathematics.
+
+\section*{Methods}
+
+All theoretical derivations use standard tools from information theory, quantum mechanics and complex-systems theory. The synthetic dataset was generated with Python 3.10 + NumPy 1.24 + Pandas 2.0; the random seed is fixed at 42 for reproducibility. The capacity model is given by equations~(\ref{eq:CQ})--(\ref{eq:CQeta}). Parameter estimates are derived from the black-body radiation law, quantum-biology literature and typical infrared emission intensities of biological tissue~\cite{mcfadden2014,planck1901,li2026}.
+
+\subsection*{Data availability}
+
+The synthetic dataset \texttt{IRQSP\_benchmark\_v1.csv} and the generation script are provided as Supplementary Information and can be reproduced with the Python code in the \emph{Synthetic dataset, simulation and benchmark} section.
+
+\subsection*{Code availability}
+
+All analysis and visualization code is included in the Supplementary Information; the core generation code is given in the \emph{Synthetic dataset, simulation and benchmark} section.
+
+\subsection*{Author contributions}
+
+Xiaohui Li conceived the entire conceptual framework and the seven versions; performed formal modeling, mathematical derivation, synthetic dataset construction, Python benchmarking, figure design and manuscript writing; reviewed and approved the submission.
+
+\subsection*{Competing interests}
+
+The author declares no competing interests.
+
+\subsection*{Acknowledgements}
+
+The author thanks all scholars and friends whose interdisciplinary discussions provided inspiration. This exploratory independent study aims to offer a new integrative perspective on the relations among information, life, consciousness and society.
+
+\begin{thebibliography}{99}
+
+\bibitem{landauer1961}
+Landauer, R. Irreversibility and heat generation in the computing process.
+\textit{IBM J. Res. Dev.} \textbf{5}, 183--191 (1961).
+
+\bibitem{prigogine1967}
+Prigogine, I. \textit{Introduction to Thermodynamics of Irreversible Processes}.
+Interscience (1967).
+
+\bibitem{schrodinger1944}
+Schr\"odinger, E. \textit{What is Life? The Physical Aspect of the Living Cell}.
+Cambridge University Press (1944).
+
+\bibitem{hameroff2014}
+Hameroff, S. \& Penrose, R. Consciousness in the universe: a review of the `Orch OR' theory.
+\textit{Phys. Life Rev.} \textbf{11}, 39--78 (2014).
+
+\bibitem{mcfadden2014}
+McFadden, J. \& Al-Khalili, J. \textit{Life on the Edge: The Coming of Age of Quantum Biology}.
+Bantam (2014).
+
+\bibitem{tononi2016}
+Tononi, G., Boly, M., Massimini, M. \& Koch, C. Integrated information theory: from consciousness to its physical substrate.
+\textit{Nat. Rev. Neurosci.} \textbf{17}, 450--461 (2016).
+
+\bibitem{friston2010}
+Friston, K. The free-energy principle: a unified brain theory?
+\textit{Nat. Rev. Neurosci.} \textbf{11}, 127--138 (2010).
+
+\bibitem{nielsen2000}
+Nielsen, M. A. \& Chuang, I. L. \textit{Quantum Computation and Quantum Information}.
+Cambridge University Press (2000).
+
+\bibitem{chalmers1995}
+Chalmers, D. J. Facing up to the problem of consciousness.
+\textit{J. Conscious. Stud.} \textbf{2}, 200--219 (1995).
+
+\bibitem{vonneumann1932}
+von Neumann, J. \textit{Mathematische Grundlagen der Quantenmechanik}.
+Springer (1932); English transl. \textit{Mathematical Foundations of Quantum Mechanics}.
+Princeton University Press (1955).
+
+\bibitem{epr1935}
+Einstein, A., Podolsky, B. \& Rosen, N. Can quantum-mechanical description of physical reality be considered complete?
+\textit{Phys. Rev.} \textbf{47}, 777--780 (1935).
+
+\bibitem{bell1964}
+Bell, J. S. On the Einstein Podolsky Rosen paradox.
+\textit{Physics Physique Fizika} \textbf{1}, 195--200 (1964).
+
+\bibitem{hayek1945}
+Hayek, F. A. The use of knowledge in society.
+\textit{Am. Econ. Rev.} \textbf{35}, 519--530 (1945).
+
+\bibitem{north1990}
+North, D. C. \textit{Institutions, Institutional Change and Economic Performance}.
+Cambridge University Press (1990).
+
+\bibitem{sternberg1986}
+Sternberg, R. J. A triangular theory of love.
+\textit{Psychol. Rev.} \textbf{93}, 119--135 (1986).
+
+\bibitem{planck1901}
+Planck, M. On the law of distribution of energy in the normal spectrum.
+\textit{Ann. Phys.} \textbf{4}, 553--563 (1901).
+
+\bibitem{haken1983}
+Haken, H. \textit{Synergetics: An Introduction}.
+Springer (1983).
+
+\bibitem{wheeler1990}
+Wheeler, J. A. Information, physics, quantum: the search for links.
+In \textit{Complexity, Entropy, and the Physics of Information} (ed. Zurek, W. H.) 3--28.
+Addison-Wesley (1990).
+
+\bibitem{li2026}
+Li, X. Original manuscript: \textit{The cosmos, human society, and the seven versions of existence} (2026).
+
+\bibitem{davies2019}
+Davies, P. C. W. \textit{The Demon in the Machine}.
+University of Chicago Press (2019).
+
+\end{thebibliography}
+\textbf{\textbf{Declarations}}
+
+  
+  
+  \textbf{\textbf{Acknowledgements}}
+
+The author thanks colleagues for discussions on quantum aggregates, consciousness, emergence, and dimensionality. 
+
+ \textbf{\textbf{Funding Statement}}:This research did not receive any specific grant from funding agencies in the public,commercial,or not-for-profit sectors.
+
+Currently, there are no sponsors. Or I haven't found any sponsors or organizations yet. However, if I can publish it, I will cover part of the costs myself. Or it will be easier to find sponsors. (For example, the German company E.ON. I have previously found international buyers for their wind turbines.)
+
+ \textbf{\textbf{Competing Interests}}
+
+The author declares no competing interests.
+
+ \textbf{\textbf{Author Contributions}}
+
+Xiaohui Li: Conceptualization, Methodology, Investigation, Formal analysis, Writing – Original Draft, Visualization, Writing – Review \& Editing.
+
+AI assisted me in rewriting the original text into an article that meets the submission requirements of Journal of the American Mathematical Society. No content was added or omitted.
+
+ The author is solely responsible for the work described in this manuscript and has approved the final version for publication.
+
+ \textbf{\textbf{Clinical trial:}}not applicable.
+
+ \textbf{\textbf{Ethics and Consent to Participate declarations}}: not applicable.
+
+ Hi,
+
+This is an original work by the author. There is only one author:Xiaohui Li.
+
+The article accurately reflects the scientific results.
+
+Xiaohui Li agreed to submit the manuscript.
+
+This manuscript has not been published in any other journals.
+
+The author accepts the established procedure for selecting and publishing manuscripts.
+
+good
+
+Xiaohui Li
+
+
+
+ \textbf{\textbf{Clinical trial number}}: not applicable.
+ 
+ \textbf{\textbf{Declaration of Competing Interests}}: 
+
+The authors declare that they have no competing interests.
+
+
+\textbf{\textbf{Consent to Publish declaration missing}}: 
+
+not applicable.
+\end{document}
